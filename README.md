@@ -28,14 +28,23 @@ This project was created as part of an Advanced Web Development course activity 
 
 ## 📁 File Structure
 app/
+
 ├── Controllers/
+
 │   └── UserController.php
+
 ├── Models/
+
 │   └── UserModel.php
+
 └── Views/
+
 └── user_list.php
+
 public/
+
 └── uploads/
+
 
 ## 🗄 Database Setup
 ```sql
